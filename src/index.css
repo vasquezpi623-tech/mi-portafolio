@@ -1,16 +1,18 @@
-:root {
-  --text: #6b5870;
-  --text-h: #4a1942;
-  --bg: #fffafb;
-  --bg-soft: #fff5f9;
-  --border: #ead7f3;
-  --accent: #a855f7;
-  --accent-pink: #ec4899;
-  --accent-bg: rgba(168, 85, 247, 0.1);
-  --shadow: 0 10px 30px rgba(147, 51, 234, 0.08);
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap');
 
-  --sans: 'Segoe UI', 'Trebuchet MS', system-ui, -apple-system, sans-serif;
-  --heading: 'Trebuchet MS', 'Segoe UI', system-ui, -apple-system, sans-serif;
+:root {
+  --text: #4A363B;
+  --text-h: #332024;
+  --bg: #FFF9F4;
+  --bg-soft: #FFF0F3;
+  --border: #EBD9D0;
+  --accent: #C9A86A;
+  --accent-pink: #F2A7C3;
+  --accent-bg: rgba(201, 168, 106, 0.12);
+  --shadow: 0 10px 30px rgba(180, 130, 130, 0.08);
+  
+  --sans: 'Poppins', sans-serif;
+  --heading: 'Playfair Display', serif;
 
   font-family: var(--sans);
   line-height: 1.5;

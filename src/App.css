@@ -74,7 +74,7 @@
   border-radius: 12px;
   display: grid;
   place-items: center;
-  background: linear-gradient(135deg, #a855f7, #ec4899);
+  background: linear-gradient(135deg, #C9A86A, #F2A7C3);
   color: white;
   font-weight: 800;
   box-shadow: 0 10px 24px rgba(168, 85, 247, 0.28);
@@ -103,7 +103,7 @@
 }
 
 .nav-links .nav-cta {
-  background: linear-gradient(135deg, #a855f7, #ec4899);
+  background: linear-gradient(135deg, #C9A86A, #F2A7C3);
   color: white;
   box-shadow: 0 8px 20px rgba(236, 72, 153, 0.22);
 }
@@ -140,7 +140,7 @@
 }
 
 .highlight {
-  background: linear-gradient(135deg, #9333ea 0%, #ec4899 100%);
+  background: linear-gradient(135deg, #9333ea 0%, #F2A7C3 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -185,7 +185,7 @@
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, #a855f7, #ec4899);
+  background: linear-gradient(135deg, #C9A86A, #F2A7C3);
   color: white;
   box-shadow: 0 12px 28px rgba(168, 85, 247, 0.28);
 }
@@ -221,7 +221,7 @@
   display: block;
   font-size: 1.7rem;
   font-weight: 800;
-  color: #a855f7;
+  color: #C9A86A;
   line-height: 1.1;
   margin-bottom: 4px;
 }
@@ -494,7 +494,7 @@
 .skill-fill {
   height: 100%;
   border-radius: 999px;
-  background: linear-gradient(90deg, #a855f7, #ec4899);
+  background: linear-gradient(90deg, #C9A86A, #F2A7C3);
   box-shadow: 0 4px 10px rgba(236, 72, 153, 0.25);
 }
 
@@ -781,4 +781,32 @@ a.contact-item:hover {
   .avatar-initials {
     font-size: 2.8rem;
   }
+}
+/* BRILLO ELEGANTE */
+.btn-primary {
+  background: linear-gradient(135deg, #F2A7C3, #F8D7A0, #C9A86A) !important;
+  box-shadow: 0 8px 20px rgba(242, 167, 195, 0.45), 0 2px 8px rgba(201, 168, 106, 0.35) !important;
+  border: 1px solid #FFE9C9 !important;
+}
+
+.avatar {
+  background: linear-gradient(135deg, #F9C6D8, #FFD9A0, #C9A86A) !important;
+  box-shadow: 0 10px 25px rgba(242, 167, 195, 0.5) !important;
+  border: 3px solid #FFF5E6 !important;
+}
+
+.pill {
+  background: linear-gradient(135deg, #FFF0F3, #FFF8E7) !important;
+  border: 1px solid #F2C9A0 !important;
+}
+
+h1 {
+  background: linear-gradient(90deg, #332024, #C9A86A, #E8A0B8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.avatar-circle {
+  background: linear-gradient(135deg, #F9C6D8, #FFD9A0, #C9A86A) !important;
+  border: 3px solid #FFF5E6 !important;
+  box-shadow: 0 10px 25px rgba(242, 167, 195, 0.5) !important;
 }
